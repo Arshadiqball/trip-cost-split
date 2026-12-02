@@ -1,0 +1,13 @@
+{
+  "rows": [
+    {
+      "name": "hotel",
+      "amount": 300
+    },
+    {
+      "name": "train",
+      "amount": 120
+    }
+  ],
+  "total": 420
+}
